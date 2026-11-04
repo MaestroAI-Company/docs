@@ -50,16 +50,39 @@ The web build runs in any modern browser. On the web, Opera can use the browser'
 The desktop app can run a Sampler Hub without a separate installation:
 
 1. Open **Settings → Sampler Hub**.
-2. Choose **Host the hub here**.
-3. Pair your phone or browser with the code shown by the app.
+2. Choose **Host Sampler Hub here**.
+3. Pair your phone or browser with the code shown by the app (**Invite someone**).
+
+The hosted hub runs inside Opera and shares its tray icon. Hosting stops with **Stop hosting**.
 
 This is the quickest way to try sync and shared models. For an always-on hub, install the standalone service instead: [Sampler Hub](/docs/install/hub/).
+
+## Assistant overlay
+
+Opera Desktop can open Maestro over any app, without leaving what you are doing.
+
+- **Keyboard shortcut.** Turn on **Keyboard shortcut** in **Settings → Assistant Overlay** and pick the shortcut you like.
+- **Tray icon.** Open the assistant from the tray icon. With **Keep running in the background** (in **Settings → General**), closing the window keeps Opera in the tray so the shortcut still works.
+- **Pin.** Pin the overlay to keep it on screen while you work.
+- **Push to talk.** Talk to Maestro without typing. **Auto-start microphone** opens the microphone as soon as the assistant appears.
+- **Screen selection.** Hold **Ctrl** in the overlay and select a part of your screen to send it to Maestro. Opera detects buttons, text and images under the cursor so your selection snaps to them.
+
+:::note
+On macOS, allow Opera under **System Settings → Privacy & Security**, in **Screen Recording** and **Input Monitoring**, then restart Opera. Without them, Maestro cannot see your screen or detect Ctrl.
+:::
+
+## Start with your computer
+
+Turn on **Launch at startup** in **Settings → General** and Opera starts with your computer and waits in the tray.
 
 ## Desktop behaviour
 
 - **Local storage.** The desktop shell uses the same SQLite-backed store as the app. Your data stays in the app's data directory.
 - **Local providers.** Ollama and OpenAI-compatible servers are reached over the network you configure. A local server on the same machine is the lowest-latency option.
-- **Updates.** Opera checks the latest GitHub release and shows a notice at the top of **Settings** when a newer version is out. Install it over the current one, your data is kept. On the first launch after an update, a **What's new** sheet shows the release notes. Source builds update with `git pull` and a rebuild.
+- **Local AI on your graphics card.** Voice transcription (Whisper), screen element detection and offline voices run natively on the computer's graphics card, up to several times faster than inside the app window. These models free their memory after 5 minutes without use.
+- **Updates.** Opera updates itself from the latest GitHub release: it shows a notice at the top of **Settings** when a newer version is out, and installing it keeps your data. A `.deb` install cannot replace itself, so Opera opens the release page instead. On the first launch after an update, a **What's new** sheet shows the release notes. Source builds update with `git pull` and a rebuild.
+- **Beta versions.** Turn on **Beta versions** in **Settings → General** to get new versions of Opera before they reach everyone. Betas are tested less and can contain bugs; back up your conversations first. Turning it off does not go back to a stable version, you stay on the beta until the next stable release.
+- **Linux.** The AppImage installs itself on first launch, adds Opera to your applications menu and updates itself. Local AI uses your graphics card through Vulkan.
 
 :::caution
 If you use a cloud provider on desktop, the provider receives the conversation content needed to answer. Use a local model or incognito mode when that is not acceptable.

@@ -34,7 +34,7 @@ Use a local model, an Ollama server, or an OpenAI-compatible endpoint on your ow
 
 ## Incognito mode
 
-Incognito conversations are never written to history. They still use whichever provider is selected, so the provider can receive the content while it answers. Incognito protects local history, not the network.
+Turn it on with the incognito button in the top bar before you start the conversation. Incognito conversations are never written to history. They still use whichever provider is selected, so the provider can receive the content while it answers. Incognito protects local history, not the network.
 
 ## Sync and backups
 

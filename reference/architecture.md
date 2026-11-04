@@ -9,10 +9,10 @@ Opera is a single Expo application that targets Android, the web and a Tauri des
 
 | Layer | Technology |
 | --- | --- |
-| Mobile / web UI | Expo SDK 57, React Native, `expo-router`, React 19 |
+| Mobile / web UI | Expo SDK 58, React Native, `expo-router`, React 19 |
 | Local database | SQLite via `expo-sqlite` |
 | On-device AI | LiteRT-LM, Android AICore (Gemini Nano), ExecuTorch for object detection |
-| Speech | System speech recognizer, Whisper via `@xenova/transformers` on web |
+| Speech | System speech recognizer, Whisper via `@xenova/transformers` on web, Whisper running natively on the graphics card on desktop |
 | Native Android | Kotlin / Java: voice interaction, overlay, screen capture, text selection, AICore bridge |
 | Crypto | `react-native-quick-crypto` / WebCrypto |
 | Desktop shell | Tauri |

@@ -11,8 +11,8 @@ On Android, Stand-by is Opera's screen saver. The screen is always dark, whateve
 
 ## Turn it on
 
-1. In Opera, open **Settings → Screen Saver**.
-2. Tap **Open screen saver settings**. This opens Android's screen saver page.
+1. In Opera, open **Settings → Standby**.
+2. Tap **Open settings**. This opens Android's screen saver page.
 3. Choose **Opera** as the screen saver, then pick when it starts: while charging, while docked, or both.
 
 The device shows Stand-by the next time it charges or docks with the screen idle.
@@ -46,7 +46,7 @@ The card shows what is worth seeing at a glance while Maestro talks:
 - **List**: up to six short items, for example the ingredients of a recipe.
 - **Action button**: opens a page found by a tool during the answer, or a device link to call someone, send a message, write an email or open a place in your maps app. Maestro never makes up a link.
 
-Other widgets, like the weather or a map, show next to the card when they help. On a wide screen the card sits on the right, next to the answer. On a tall one it goes under the answer, above the action button.
+Other widgets, like the weather, show next to the card when they help. On a wide screen the card sits on the right, next to the answer. On a tall one it goes under the answer, above the action button.
 
 ## Sleep and anti burn-in
 
@@ -57,7 +57,7 @@ With **Anti burn-in** on, the clock and butterflies move a few pixels every minu
 ## Privacy
 
 - **Conversations are saved** in your history like any other chat, so you can open a Stand-by conversation later in Opera and continue it there.
-- **Incognito mode** is one tap away on the clock screen, before you ask. The button is hidden during a conversation, so switch it on first. Questions asked in incognito are never saved. You can hide the button in **Settings → Screen Saver**.
+- **Incognito mode** is one tap away on the clock screen, before you ask. The button is hidden during a conversation, so switch it on first. Questions asked in incognito are never saved. You can hide the button in **Settings → Standby**.
 - **The wake word runs on the device.** Opera listens for "Maestro" locally, and nothing leaves the device until it hears it. It listens only while Stand-by is idle: it pauses while you talk, while Maestro answers, and when Stand-by closes. Your question then goes to the model you chose, like any other message.
 - **Card pictures come from Wikipedia.** To find a picture, Opera sends the subject's name (not your question) to Wikipedia.
 
@@ -65,7 +65,7 @@ See [Privacy](/docs/guides/privacy/) for the rest.
 
 ## Settings
 
-In Opera, **Settings → Screen Saver**:
+In Opera, **Settings → Standby**:
 
 | Setting | What it does |
 | --- | --- |

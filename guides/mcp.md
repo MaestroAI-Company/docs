@@ -14,7 +14,8 @@ For anything else, connect a [Model Context Protocol](https://modelcontextprotoc
 | Tool | What it does |
 | --- | --- |
 | Web search | Searches DuckDuckGo |
-| Page fetch | Reads a web page and returns its content |
+| Page fetch | Reads a web page and returns its content and its images |
+| Read image | Looks at an image from a web page, such as a chart or a screenshot, and describes it. The selected model must understand images |
 | Math | Evaluates calculations |
 | Clipboard | Reads or writes the clipboard |
 | Open app | Launches an installed app |
@@ -30,7 +31,7 @@ Tools are opt-in at the point of use. A tool that is disabled is not offered to 
 
 MCP servers are managed from Opera's settings. The exact fields depend on the server, but the flow is:
 
-1. Open **Settings → Tools & MCP**.
+1. Open **Settings → Tools**, then **MCP Servers**.
 2. Add a server with its name and endpoint.
 3. Complete OAuth if the server requires it.
 4. Enable the tools you want the model to see.

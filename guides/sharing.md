@@ -18,7 +18,7 @@ Opera gives you several ways to move data. They have different trust models, so 
 
 Sampler Hub is the most complete option. Pair a phone, desktop and browser, then choose what each device syncs. Records are sealed on the device with the profile key before they reach the hub, so the hub stores ciphertext.
 
-- Pairing uses a one-time QR code or 8-character code.
+- Pairing uses a one-time QR code or 8-character code. On the same network, a device can also sign into an existing profile with its password alone.
 - Each device has its own key and permissions.
 - Removing a device cuts off access on the next request.
 - Admin profiles can manage devices and updates from Opera.

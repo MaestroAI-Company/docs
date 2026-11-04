@@ -32,7 +32,9 @@ Every command accepts `--data-dir <path>` to use another data directory, for exa
 sampler-hub pair
 ```
 
-The code is valid for a single pairing. On the same network, Opera also discovers the hub automatically, but the code is still required. A wrong code closes the pairing endpoint after five attempts.
+The code is valid for a single pairing. A wrong code closes the pairing endpoint after five attempts.
+
+On the same network, Opera also discovers the hub automatically. A device can then sign into an existing profile with its password alone, without a code, as long as **Visible on the local network** is on. A new profile, or a device outside the network, still needs the code.
 
 ## Devices
 
@@ -51,7 +53,7 @@ sampler-hub profiles promote 2c9e
 sampler-hub profiles remove 2c9e
 ```
 
-The first profile manages the hub; promoted profiles become admins. Removing a profile deletes its data, devices and hosted MCP servers from the hub.
+The first profile manages the hub; promoted profiles become admins. Members only see their own profile, and only admins receive the hub's CPU and memory use. Removing a profile deletes its data, devices and hosted MCP servers from the hub.
 
 :::danger
 Profile removal is irreversible. A profile with no remaining device and a forgotten password cannot be recovered.

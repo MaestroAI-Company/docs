@@ -54,6 +54,10 @@ Opera can take the Android assistant role:
 
 The assistant role is optional. Opera still works as a normal app without it.
 
+## Share to Opera
+
+Opera appears in Android's share sheet. Share text, an image or a compatible file from another app and it lands in the message box, ready to send. Files Opera cannot use with the selected model are refused.
+
 ## Permissions
 
 Opera asks for permissions only when a feature needs them:

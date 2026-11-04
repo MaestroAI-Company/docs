@@ -34,6 +34,12 @@ Opera is in beta. Features and screens may change between builds, especially aro
 
 If you want Opera to replace Google Assistant, set it as the default assistant. This is optional and can be reversed at any time.
 
+## Make it yours
+
+- **Personality.** In **Settings → Maestro**, the personality card describes how Maestro talks as one sentence: its mood, its tone (casual, natural or formal) and how detailed its answers are. Tap **Edit** to pick each word. The choice is added to Maestro's instructions.
+- **Top bar.** The toggle in the top bar switches between your chat and the Sampler Hub page, and the incognito button starts a conversation that is never saved.
+- **Share to Opera.** On Android, share text or files from any app straight into the message box.
+
 ## Keep it private
 
 Opera's defaults are local-first:

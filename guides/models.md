@@ -63,6 +63,10 @@ Any server that implements the OpenAI chat-completions API can be added with a b
 A cloud provider receives the prompt and any attachments you send while it is selected. Read [Privacy](/docs/guides/privacy/) before sending sensitive material to a hosted model.
 :::
 
+## Models from a Sampler Hub
+
+If you paired a [Sampler Hub](/docs/install/hub/), the models it serves (llama.cpp, and Ollama or LM Studio when the hub shares them) appear in the model picker under a single **Sampler** tab, even with several hubs. Hub models run on the hub's computer, so they work from any paired device. Sampler Hub seals your conversations, but its models see your requests while they answer.
+
 ## Choosing a model
 
 There is no single best model. A practical default:
