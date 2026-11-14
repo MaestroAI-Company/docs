@@ -110,7 +110,7 @@ In the hub's **Models** preferences you can:
 | --- | --- |
 | Windows | `%LOCALAPPDATA%\MaestroAI-Company\Sampler-Hub\data` |
 | macOS | `~/Library/Application Support/company.MaestroAI-Company.Sampler-Hub` |
-| Linux | `~/.local/share/samplerhub` |
+| Linux | `~/.local/share/sampler-hub` |
 
 ## Build from source
 
