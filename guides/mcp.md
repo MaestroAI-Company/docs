@@ -50,6 +50,18 @@ Give servers descriptive names. When several tools overlap, the name and descrip
 
 Members of a Sampler Hub can install and run their own MCP servers on the hub. A member's servers only reach that member's folder on the hub, never the host's files. This keeps a shared hub useful without turning it into a shared filesystem.
 
+Servers run in an operating system sandbox. Some systems cannot provide one, such as Linux without Landlock or macOS without `sandbox-exec`. On such a hub, servers installed by members are refused and show the error `this hub has no sandbox, member servers cannot run`. Servers of admins keep running.
+
+To allow member servers anyway, add this line to the hub `config.toml` (see [Custom iroh relay](../advanced/custom-relay.md) for where it lives) and restart the hub:
+
+```toml
+unsandboxed_member_mcp = true
+```
+
+:::caution
+Without a sandbox a member's server can read and write any file the hub can, so only enable this for members you fully trust.
+:::
+
 ## Security
 
 - Treat an MCP server as code you are choosing to trust. It can see the inputs the model sends it.
