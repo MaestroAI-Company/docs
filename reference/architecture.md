@@ -3,7 +3,7 @@ title: Architecture
 description: How the app, providers, storage, native modules and Sampler Hub fit together.
 ---
 
-Opera is a single Expo application that targets Android, the web and a Tauri desktop shell. The same TypeScript code drives the chat interface, provider layer and local storage on every platform; native code is used only where a platform capability requires it.
+Opera is a single Expo application that targets Android, iOS and iPadOS, the web and a Tauri desktop shell. The same TypeScript code drives the chat interface, provider layer and local storage on every platform; native code is used only where a platform capability requires it.
 
 ## Stack
 
@@ -11,7 +11,7 @@ Opera is a single Expo application that targets Android, the web and a Tauri des
 | --- | --- |
 | Mobile / web UI | Expo SDK 58, React Native, `expo-router`, React 19 |
 | Local database | SQLite via `expo-sqlite` |
-| On-device AI | LiteRT-LM, Android AICore (Gemini Nano), ExecuTorch for object detection |
+| On-device AI | LiteRT-LM, Android AICore (Gemini Nano), Apple Foundation Models (iOS and macOS), ExecuTorch for object detection |
 | Speech | System speech recognizer, Whisper via `@xenova/transformers` on web, Whisper running natively on the graphics card on desktop |
 | Native Android | Kotlin / Java: voice interaction, overlay, screen capture, text selection, AICore bridge |
 | Crypto | `react-native-quick-crypto` / WebCrypto |
@@ -32,7 +32,7 @@ Keeping providers behind one interface is what lets a conversation switch models
 
 ## Providers
 
-- **Built-in**: Gemini Nano through Android AICore, or the browser's built-in model on web.
+- **Built-in**: Gemini Nano through Android AICore, Apple Foundation Models on iOS and macOS, or the browser's built-in model on web.
 - **On-device**: `.litertlm` models run through LiteRT-LM.
 - **Ollama**: an HTTP provider pointed at an Ollama server.
 - **OpenAI-compatible**: any chat-completions endpoint, including LM Studio and self-hosted gateways.
@@ -55,6 +55,10 @@ The Android build includes Kotlin/Java modules for capabilities the web runtime 
 - the AICore bridge for Gemini Nano.
 
 These are exposed to TypeScript through native modules and are optional at runtime. A missing permission disables the feature, not the app.
+
+## Native Apple modules
+
+On iOS and iPadOS, a Swift module bridges Apple Foundation Models and the Sampler Hub client, and extensions provide sharing, widgets and Live Activities. On macOS, the Tauri shell links a Swift package for Apple Foundation Models. The Mac App Store build is compiled without the updater, global shortcut, screen capture and overlay code, which the App Store sandbox does not allow.
 
 ## Crypto and sync
 

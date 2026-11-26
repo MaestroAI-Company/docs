@@ -9,6 +9,10 @@ Stand-by turns your device into a small smart display. While it charges or sits 
 
 On Android, Stand-by is Opera's screen saver. The screen is always dark, whatever theme Opera uses.
 
+:::note
+Stand-by is available on Android and in the browser. iPhone, iPad, Windows, Linux and the Mac apps do not have it. See the [availability table](/docs/getting-started/#availability-by-platform).
+:::
+
 ## Turn it on
 
 1. In Opera, open **Settings → Standby**.

@@ -21,8 +21,8 @@ Conversations and attachments live in the app's private SQLite storage. On-devic
 
 ## Which models can I use?
 
-- Gemini Nano through Android AICore, or the browser's built-in model.
-- On-device `.litertlm` models via LiteRT-LM.
+- The built-in model: Gemini Nano through Android AICore, Apple's foundation model on iPhone, iPad and Mac, or the browser's built-in model.
+- On-device `.litertlm` models via LiteRT-LM, on Android and iOS.
 - Ollama.
 - Any OpenAI-compatible endpoint, including LM Studio and self-hosted gateways.
 
@@ -46,7 +46,17 @@ If no paired device remains, the profile cannot be decrypted. There is no accoun
 
 ## Which platforms are supported?
 
-Opera runs on Android, the web, and as Opera Desktop on Windows (x64 and ARM64), macOS (Apple silicon) and Linux (x86_64 and arm64). Sampler Hub runs on Windows, macOS (Apple silicon) and Linux (x86_64 and arm64). Check the releases page for the latest builds.
+Opera runs on Android, on iPhone and iPad (iOS and iPadOS 17 or newer), on the web, and as Opera Desktop on Windows (x64 and ARM64), macOS (Apple silicon) and Linux (x86_64 and arm64). Sampler Hub runs on Windows, macOS (Apple silicon) and Linux (x86_64 and arm64). Check the releases page for the latest builds.
+
+Features differ between platforms: see the [availability table](/docs/getting-started/#availability-by-platform).
+
+## Where do I get Opera on iPhone and iPad?
+
+On the [App Store](https://apps.apple.com/app/id6838481351). It is not available in France yet, because of the encryption declaration the French App Store requires. In France, and for anyone who wants betas, join the public beta on TestFlight. See [iPhone and iPad](/docs/install/ios/).
+
+## Is there a Mac App Store version?
+
+Yes, on the [Mac App Store](https://apps.apple.com/app/id6838481351) (macOS 13 or newer), and a `.dmg` on GitHub (macOS 12 or newer). The App Store version is sandboxed: it has no assistant overlay and updates through the App Store. To use the overlay on a Mac, install the GitHub version. See [Desktop](/docs/install/desktop/#macos).
 
 ## Which languages does the interface support?
 

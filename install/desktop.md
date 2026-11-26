@@ -7,7 +7,7 @@ Opera Desktop brings Maestro to your computer, on Windows, macOS and Linux. It c
 
 ## Install a release
 
-Download your build from the [download page](https://maestroai.company/opera#download) or from the [latest Opera release](https://github.com/MaestroAI-Company/opera/releases/latest):
+On a Mac, you can also install Opera from the Mac App Store, see [macOS](#macos). Otherwise, download your build from the [download page](https://maestroai.company/opera#download) or from the [latest Opera release](https://github.com/MaestroAI-Company/opera/releases/latest):
 
 | Platform | File | Install |
 |---|---|---|
@@ -22,6 +22,25 @@ The builds are not signed yet. Windows SmartScreen may ask you to confirm with *
 :::
 
 If a build is not available for your platform, run Opera in the browser or build it from source.
+
+## macOS
+
+Opera comes in two versions on the Mac. Both run on Apple silicon. Apple's built-in model needs macOS 26 or newer, see [Models](/docs/guides/models/#built-in-models).
+
+| | Mac App Store | GitHub release (`.dmg`) |
+| --- | --- | --- |
+| Minimum macOS | 13 | 12 |
+| Install | [Opera on the Mac App Store](https://apps.apple.com/app/id6838481351) | `opera-macos-aarch64.dmg` from the [latest release](https://github.com/MaestroAI-Company/opera/releases/latest) |
+| Updates | Through the App Store | Opera updates itself, with the **Beta versions** option |
+| Assistant overlay | **Not available** | Yes, with a keyboard shortcut and screen selection |
+| Sandbox | Yes, as the App Store requires | No |
+| Launch at startup and tray icon | Yes | Yes |
+
+:::note
+The Mac App Store version has no assistant overlay: it needs a global keyboard shortcut and screen capture, which the App Store sandbox does not allow. To use the overlay on a Mac, install the `.dmg` from GitHub instead.
+:::
+
+The two versions do not share their data, so switching from one to the other starts empty. Move your conversations with an encrypted backup or a Sampler Hub, see [Sync and sharing](/docs/guides/sharing/).
 
 ## Run from source
 
@@ -55,11 +74,19 @@ The desktop app can run a Sampler Hub without a separate installation:
 
 The hosted hub runs inside Opera and shares its tray icon. Hosting stops with **Stop hosting**.
 
+:::note
+In the Mac App Store version, Opera runs in the App Store sandbox. Member MCP servers need an operating system sandbox of their own (see [Tools and MCP](/docs/guides/mcp/#hosted-mcp-servers-on-the-hub)), which the sandboxed app may not be able to provide. This has not been verified, so a hub hosted there may refuse member servers.
+:::
+
 This is the quickest way to try sync and shared models. For an always-on hub, install the standalone service instead: [Sampler Hub](/docs/install/hub/).
 
 ## Assistant overlay
 
 Opera Desktop can open Maestro over any app, without leaving what you are doing.
+
+:::caution
+The assistant overlay is not part of the Mac App Store version. On a Mac, use the `.dmg` from the [GitHub release](#macos). It is available on Windows and Linux, and on Android as the [assistant](/docs/install/android/#set-opera-as-your-assistant).
+:::
 
 - **Keyboard shortcut.** Turn on **Keyboard shortcut** in **Settings → Assistant Overlay** and pick the shortcut you like.
 - **Tray icon.** Open the assistant from the tray icon. With **Keep running in the background** (in **Settings → General**), closing the window keeps Opera in the tray so the shortcut still works.
@@ -79,9 +106,9 @@ Turn on **Launch at startup** in **Settings → General** and Opera starts with 
 
 - **Local storage.** The desktop shell uses the same SQLite-backed store as the app. Your data stays in the app's data directory.
 - **Local providers.** Ollama and OpenAI-compatible servers are reached over the network you configure. A local server on the same machine is the lowest-latency option.
-- **Local AI on your graphics card.** Voice transcription (Whisper), screen element detection and offline voices run natively on the computer's graphics card, up to several times faster than inside the app window. These models free their memory after 5 minutes without use.
-- **Updates.** Opera updates itself from the latest GitHub release: it shows a notice at the top of **Settings** when a newer version is out, and installing it keeps your data. A `.deb` install cannot replace itself, so Opera opens the release page instead. On the first launch after an update, a **What's new** sheet shows the release notes. Source builds update with `git pull` and a rebuild.
-- **Beta versions.** Turn on **Beta versions** in **Settings → General** to get new versions of Opera before they reach everyone. Betas are tested less and can contain bugs; back up your conversations first. Turning it off does not go back to a stable version, you stay on the beta until the next stable release.
+- **Local AI on your graphics card.** Voice transcription (Whisper), screen element detection and offline voices run natively on the computer's graphics card, up to several times faster than inside the app window. These models free their memory after 5 minutes without use. The Mac App Store version has no screen element detection or screen capture, since they are only built into the GitHub version.
+- **Updates.** Opera updates itself from the latest GitHub release (the Mac App Store version updates through the App Store): it shows a notice at the top of **Settings** when a newer version is out, and installing it keeps your data. A `.deb` install cannot replace itself, so Opera opens the release page instead. On the first launch after an update, a **What's new** sheet shows the release notes. Source builds update with `git pull` and a rebuild.
+- **Beta versions.** Turn on **Beta versions** in **Settings → General** (not shown in the Mac App Store version) to get new versions of Opera before they reach everyone. Betas are tested less and can contain bugs; back up your conversations first. Turning it off does not go back to a stable version, you stay on the beta until the next stable release.
 - **Linux.** The AppImage installs itself on first launch, adds Opera to your applications menu and updates itself. Local AI uses your graphics card through Vulkan.
 
 :::caution

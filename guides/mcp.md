@@ -3,7 +3,7 @@ title: Tools and MCP
 description: Connect calendars, files, search and custom Model Context Protocol servers.
 ---
 
-Opera can call tools during a conversation: search the web, fetch a page, do math, read the clipboard, open apps, send messages, look up contacts, read the calendar, set alarms, and open Android settings panels. Each tool can be switched on or off.
+Opera can call tools during a conversation: search the web, fetch a page, do math, read the clipboard, open apps, send messages, look up contacts, read the calendar, set alarms, and open Android settings panels. Each tool can be switched on or off, and some depend on the platform.
 
 For anything else, connect a [Model Context Protocol](https://modelcontextprotocol.io) server. MCP is an open protocol for exposing tools and data to AI clients. Opera supports OAuth-aware MCP servers, and their tools appear in chat.
 
@@ -24,6 +24,12 @@ For anything else, connect a [Model Context Protocol](https://modelcontextprotoc
 | Calendar | Reads and creates events |
 | Alarms | Creates alarms and timers |
 | Settings panels | Opens Android settings screens |
+
+Not every tool exists everywhere:
+
+- **Web search, page fetch and read image** work on Android, iOS and desktop, not in the browser.
+- **Contacts and calendar** work on Android and iOS.
+- **Alarms and settings panels** are Android only.
 
 Tools are opt-in at the point of use. A tool that is disabled is not offered to the model, and a permission you have not granted blocks the related tool.
 

@@ -11,20 +11,39 @@ Opera does not lock you to one model provider. You can switch providers per conv
 
 | Provider | Runs where | Best for |
 | --- | --- | --- |
-| **Built-in** | Android AICore (Gemini Nano) or the browser's built-in model | Zero-setup, short tasks, quick replies |
-| **On-device** | The phone or computer running Opera | Offline use and maximum privacy |
+| **Built-in** | Android AICore (Gemini Nano), Apple's foundation model on iPhone, iPad and Mac, or the browser's built-in model | Zero-setup, short tasks, quick replies |
+| **On-device** | The Android or iOS device running Opera | Offline use and maximum privacy |
 | **Ollama** | Your machine or a server you control | Larger models, fast local inference |
 | **OpenAI-compatible** | Any compatible endpoint (Mistral, LM Studio, and others) | Using a hosted or self-hosted API |
 
 ## Built-in models
 
-On supported Android devices, Opera can use Gemini Nano through Android AICore. On the web, it can use the browser's built-in model when available. Built-in models need no download and no API key, but availability depends on the device and platform.
+Built-in models need no download and no API key, but availability depends on the device and platform:
+
+| Platform | Built-in model | Requirements |
+| --- | --- | --- |
+| Android | Gemini Nano through Android AICore | A device that supports AICore |
+| iPhone and iPad | Apple Foundation Models | iOS or iPadOS 26 or newer, Apple Intelligence turned on |
+| macOS (App Store and GitHub) | Apple Foundation Models | macOS 26 or newer, Apple Intelligence turned on |
+| Web | The browser's built-in model | A browser with the Prompt API |
+| Windows and Linux | None | Use Ollama, an endpoint or a Sampler Hub model |
+
+### Apple Foundation Models
+
+On iPhone, iPad and Mac, the built-in model is the language model Apple ships with Apple Intelligence. It runs on the device through Apple's Foundation Models framework, so the conversation does not leave it. Opera shows it as **Apple Foundation Model**, with the model version the system reports.
+
+- Turn on Apple Intelligence in **Settings → Apple Intelligence & Siri** (**System Settings** on a Mac). Without it, Opera tells you the model is off.
+- Right after Apple Intelligence is turned on, the system may still be preparing the model. Opera asks you to try again in a moment.
+- The model can use Opera's tools. It can read an image when the system model supports images.
+- The model is part of the operating system: Opera does not download it and you cannot remove it from Opera.
+
+On Android, Opera uses Gemini Nano through AICore. On the web, it can use the browser's built-in model when available.
 
 On the web, Opera uses the [Prompt API](https://developer.mozilla.org/en-US/docs/Web/API/Prompt_API). Mozilla keeps a [compatibility table](https://developer.mozilla.org/en-US/docs/Web/API/Prompt_API#browser_compatibility) showing which browsers and versions can provide a built-in model. In practice it works in recent Chrome on desktop; Firefox and Safari do not expose the API yet.
 
 ## On-device models
 
-On-device models run through LiteRT-LM using `.litertlm` files. They stay on the device and work without a network connection.
+On-device models run through LiteRT-LM using `.litertlm` files. They stay on the device and work without a network connection. They are available on Android and iOS; on a computer, run a model with [Ollama](#ollama) or on a [Sampler Hub](/docs/install/hub/).
 
 - Download a model from the model picker, or import a compatible file.
 - Larger models produce better answers but need more memory and generate more slowly.
