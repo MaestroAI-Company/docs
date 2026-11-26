@@ -30,12 +30,11 @@ Built-in models need no download and no API key, but availability depends on the
 
 ### Apple Foundation Models
 
-On iPhone, iPad and Mac, the built-in model is the language model Apple ships with Apple Intelligence. It runs on the device through Apple's Foundation Models framework, so the conversation does not leave it. Opera shows it as **Apple Foundation Model**, with the model version the system reports.
+On iPhone, iPad and Mac, Opera can use the model Apple ships with Apple Intelligence. It runs on the device, so the conversation does not leave it.
 
-- Turn on Apple Intelligence in **Settings → Apple Intelligence & Siri** (**System Settings** on a Mac). Without it, Opera tells you the model is off.
-- Right after Apple Intelligence is turned on, the system may still be preparing the model. Opera asks you to try again in a moment.
-- The model can use Opera's tools. It can read an image when the system model supports images.
-- The model is part of the operating system: Opera does not download it and you cannot remove it from Opera.
+- Turn on Apple Intelligence in **Settings → Apple Intelligence & Siri** (**System Settings** on a Mac). If it is off, Opera tells you.
+- Right after you turn it on, the model may still be preparing. Try again in a moment.
+- The model is part of the system: Opera does not download it.
 
 On Android, Opera uses Gemini Nano through AICore. On the web, it can use the browser's built-in model when available.
 

@@ -52,11 +52,11 @@ Features differ between platforms: see the [availability table](/docs/getting-st
 
 ## Where do I get Opera on iPhone and iPad?
 
-On the [App Store](https://apps.apple.com/app/id6838481351). It is not available in France yet, where the public TestFlight beta is the way to get it: see [Users in France](/docs/install/ios/#users-in-france). For install steps, see [iPhone and iPad](/docs/install/ios/).
+On the [App Store](https://apps.apple.com/app/id6838481351). In France, see [Users in France](/docs/install/ios/#users-in-france). Install steps are in [iPhone and iPad](/docs/install/ios/).
 
 ## Is there a Mac App Store version?
 
-Yes, on the [Mac App Store](https://apps.apple.com/app/id6838481351) (macOS 13 or newer, not available in France yet, see [Users in France](/docs/install/ios/#users-in-france)), and a `.dmg` on GitHub (macOS 12 or newer). The App Store version is sandboxed: it has no assistant overlay and updates through the App Store. To use the overlay on a Mac, install the GitHub version. See [Desktop](/docs/install/desktop/#macos).
+Yes, on the [Mac App Store](https://apps.apple.com/app/id6838481351) (macOS 13 or newer), and as a `.dmg` on GitHub (macOS 12 or newer). The App Store version has no assistant overlay: to use it, install the GitHub version. In France, see [Users in France](/docs/install/ios/#users-in-france). See [Desktop](/docs/install/desktop/#macos).
 
 ## Which languages does the interface support?
 

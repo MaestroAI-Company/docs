@@ -25,7 +25,7 @@ If a build is not available for your platform, run Opera in the browser or build
 
 ## macOS
 
-Opera comes in two versions on the Mac, plus the TestFlight beta, which also has the Mac build. Both versions run on Apple silicon. Apple's built-in model needs macOS 26 or newer, see [Models](/docs/guides/models/#built-in-models).
+Opera comes in two versions on the Mac: the Mac App Store version and the `.dmg` from GitHub. The TestFlight beta also has the Mac build. Apple's built-in model needs macOS 26 or newer, see [Models](/docs/guides/models/#built-in-models).
 
 | | Mac App Store | GitHub release (`.dmg`) |
 | --- | --- | --- |
@@ -39,8 +39,6 @@ Opera comes in two versions on the Mac, plus the TestFlight beta, which also has
 :::note
 The Mac App Store version has no assistant overlay: it needs a global keyboard shortcut and screen capture, which the App Store sandbox does not allow. To use the overlay on a Mac, install the `.dmg` from GitHub instead.
 :::
-
-The two versions do not share their data, so switching from one to the other starts empty. Move your conversations with an encrypted backup or a Sampler Hub, see [Sync and sharing](/docs/guides/sharing/).
 
 ## Run from source
 
@@ -73,10 +71,6 @@ The desktop app can run a Sampler Hub without a separate installation:
 3. Pair your phone or browser with the code shown by the app (**Invite someone**).
 
 The hosted hub runs inside Opera and shares its tray icon. Hosting stops with **Stop hosting**.
-
-:::note
-In the Mac App Store version, Opera runs in the App Store sandbox. Member MCP servers need an operating system sandbox of their own (see [Tools and MCP](/docs/guides/mcp/#hosted-mcp-servers-on-the-hub)), which the sandboxed app may not be able to provide. This has not been verified, so a hub hosted there may refuse member servers.
-:::
 
 This is the quickest way to try sync and shared models. For an always-on hub, install the standalone service instead: [Sampler Hub](/docs/install/hub/).
 
