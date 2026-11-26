@@ -49,18 +49,10 @@ Not every feature exists on every platform. Opera on the Mac App Store is sandbo
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Built-in model | ✅ Gemini Nano | ✅ Apple, iOS 26+ | ✅ Apple, macOS 26+ | ✅ Apple, macOS 26+ | ❌ | ❌ | ✅ Chrome |
 | On-device `.litertlm` models | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Ollama, OpenAI-compatible endpoints | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Pair with a Sampler Hub | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Host a Sampler Hub in the app | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Web search, page fetch, read image | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Contacts and calendar tools | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Alarms and settings panels | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Assistant overlay | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| Default assistant role | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | [Stand-by](/docs/guides/standby/) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| Wake word ("Say Maestro", in Stand-by only) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| Share to Opera | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Home screen widgets | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Updates | Play Store or APK | App Store or TestFlight | App Store | In app | In app | In app (AppImage) | Always current |
 
 :::note
