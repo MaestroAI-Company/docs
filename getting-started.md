@@ -47,20 +47,20 @@ Not every feature exists on every platform. Opera on the Mac App Store is sandbo
 
 | Feature | Android | iOS / iPadOS | macOS (App Store) | macOS (GitHub) | Windows | Linux | Web |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Built-in model | Yes (Gemini Nano) | Yes (Apple, iOS 26+) | Yes (Apple, macOS 26+) | Yes (Apple, macOS 26+) | No | No | Yes (Chrome) |
-| On-device `.litertlm` models | Yes | Yes | No | No | No | No | No |
-| Ollama, OpenAI-compatible endpoints | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
-| Pair with a Sampler Hub | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
-| Host a Sampler Hub in the app | No | No | Yes | Yes | Yes | Yes | No |
-| Web search, page fetch, read image | Yes | Yes | Yes | Yes | Yes | Yes | No |
-| Contacts and calendar tools | Yes | Yes | No | No | No | No | No |
-| Alarms and settings panels | Yes | No | No | No | No | No | No |
-| Assistant overlay | Yes | No | No | Yes | Yes | Yes | No |
-| Default assistant role | Yes | No | No | No | No | No | No |
-| [Stand-by](/docs/guides/standby/) | Yes | No | No | No | No | No | Yes |
-| Wake word ("Say Maestro", in Stand-by only) | Yes | No | No | No | No | No | Yes |
-| Share to Opera | Yes | Yes | No | No | No | No | No |
-| Home screen widgets | Yes | Yes | No | No | No | No | No |
+| Built-in model | ✅ Gemini Nano | ✅ Apple, iOS 26+ | ✅ Apple, macOS 26+ | ✅ Apple, macOS 26+ | ❌ | ❌ | ✅ Chrome |
+| On-device `.litertlm` models | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Ollama, OpenAI-compatible endpoints | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Pair with a Sampler Hub | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Host a Sampler Hub in the app | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Web search, page fetch, read image | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Contacts and calendar tools | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Alarms and settings panels | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Assistant overlay | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |
+| Default assistant role | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| [Stand-by](/docs/guides/standby/) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Wake word ("Say Maestro", in Stand-by only) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Share to Opera | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Home screen widgets | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Updates | Play Store or APK | App Store or TestFlight | App Store | In app | In app | In app (AppImage) | Always current |
 
 :::note
