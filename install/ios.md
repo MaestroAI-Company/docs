@@ -10,7 +10,7 @@ Opera for iPhone and iPad runs Maestro with Apple's built-in model, on-device mo
 Install Opera from the [App Store](https://apps.apple.com/app/id6838481351). Updates arrive through the store.
 
 :::note
-Opera is not on the French App Store yet. France requires an encryption declaration to the State before an app can be offered there, and the answer is still pending. In France, install the beta through TestFlight instead, see below.
+Opera is not on the App Store in France yet. See [Users in France](#users-in-france).
 :::
 
 ### Join the beta with TestFlight
@@ -22,6 +22,12 @@ Opera is not on the French App Store yet. France requires an encryption declarat
 3. Open Opera from the home screen. TestFlight keeps the app up to date and tells you when a new build is ready.
 
 Betas are tested less and can contain bugs. A TestFlight build expires after 90 days, so keep TestFlight's automatic updates on.
+
+## Users in France
+
+Opera is not available on the App Store in France yet, on iPhone, iPad or Mac. France requires an encryption declaration to the French State before an app can be offered there, and the answer is still pending.
+
+Until then, the public TestFlight beta works in France for iPhone, iPad and Mac. Join it with [this link](https://testflight.apple.com/join/dUG3QU2F): on an iPhone or iPad, follow the steps above; on a Mac, open the link with the TestFlight app installed from the Mac App Store.
 
 ## Built-in model
 

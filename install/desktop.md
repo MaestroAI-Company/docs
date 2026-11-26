@@ -25,12 +25,12 @@ If a build is not available for your platform, run Opera in the browser or build
 
 ## macOS
 
-Opera comes in two versions on the Mac. Both run on Apple silicon. Apple's built-in model needs macOS 26 or newer, see [Models](/docs/guides/models/#built-in-models).
+Opera comes in two versions on the Mac, plus the TestFlight beta, which also has the Mac build. Both versions run on Apple silicon. Apple's built-in model needs macOS 26 or newer, see [Models](/docs/guides/models/#built-in-models).
 
 | | Mac App Store | GitHub release (`.dmg`) |
 | --- | --- | --- |
 | Minimum macOS | 13 | 12 |
-| Install | [Opera on the Mac App Store](https://apps.apple.com/app/id6838481351) | `opera-macos-aarch64.dmg` from the [latest release](https://github.com/MaestroAI-Company/opera/releases/latest) |
+| Install | [Opera on the Mac App Store](https://apps.apple.com/app/id6838481351), not available in France yet, see [Users in France](/docs/install/ios/#users-in-france) | `opera-macos-aarch64.dmg` from the [latest release](https://github.com/MaestroAI-Company/opera/releases/latest) |
 | Updates | Through the App Store | Opera updates itself, with the **Beta versions** option |
 | Assistant overlay | **Not available** | Yes, with a keyboard shortcut and screen selection |
 | Sandbox | Yes, as the App Store requires | No |

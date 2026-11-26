@@ -21,8 +21,8 @@ Opera is in beta. Features and screens may change between builds, especially aro
 | Platform | Where to start |
 | --- | --- |
 | Android | [Join the beta or build a dev client](/docs/install/android/) |
-| iPhone and iPad | [Get it on the App Store or join the TestFlight beta](/docs/install/ios/) |
-| Desktop (Windows, macOS, Linux) | [Download a release, get it on the Mac App Store or build from source](/docs/install/desktop/) |
+| iPhone and iPad | [Get it on the App Store or join the TestFlight beta](/docs/install/ios/) (in France, [use TestFlight](/docs/install/ios/#users-in-france)) |
+| Desktop (Windows, macOS, Linux) | [Download a release, get it on the Mac App Store or build from source](/docs/install/desktop/) (in France, [use TestFlight for the Mac App Store build](/docs/install/ios/#users-in-france)) |
 | Browser | Open the web build from the Opera site, or run it locally with `npm run web` |
 | Your own server | [Install Sampler Hub](/docs/install/hub/) for sync and shared models |
 
