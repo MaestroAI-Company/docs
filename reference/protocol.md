@@ -113,6 +113,38 @@ Clients granted only `app` (without `sync` or `secrets`) receive this derived `a
 
 Possible rejection reasons: `invalid`, `expired`, `denied`, `invalid_scope`.
 
+## Browser OAuth-style login flow (`/authorize`)
+
+Instead of copying a pairing code, a third-party app can open the user's Opera web instance at:
+
+```text
+https://<opera-instance>/authorize#<base64url(JSON)>
+```
+
+Payload fields: `{ name, kind, appId?, icon?, scopes, deviceId, port?, origin?, state }`.
+
+1. If no profile is unlocked in the browser, Opera prompts the user to unlock a profile on the hub right inside `/authorize`. Authorizing requires an **admin** profile (`member` profiles are rejected cleanly with `admin_required` guidance).
+2. Opera displays a consent screen with toggleable scope checkboxes (`admin` is stripped for `kind = "client"`), and displays `payload.origin` when present.
+3. On confirmation, Opera calls `AdminRequest::AuthorizeDevice` directly on the paired hub (no HTTP server required on the hub) and binds the client to the approving admin's profile with `custom_scopes: true`.
+4. Opera delivers `{ state, ok: true, mode: "authorized", hub, scopes, profile, keyScope? }` (or `mode: "invite"` with a one-time link on older hubs lacking `AuthorizeDevice`) using one of two callback modes:
+   - **Localhost callback** (`port` `1024..65535`): Opera sends `POST http://127.0.0.1:<port>/callback`. Local servers should pin `Access-Control-Allow-Origin` to the exact Opera instance origin and return `Access-Control-Allow-Private-Network: true` for Chromium Private Network Access preflights.
+   - **Browser popup mode** (`origin`, HTTPS or localhost): Opera calls `window.opener.postMessage({ type: "sampler-authorize", state, ... }, origin)`. Web apps must verify `event.origin` and `event.data.state`.
+   `profile.key` scoping and `keyScope`:
+   - `sync` or `secrets` granted → `profile.key` is the master profile key, `keyScope: "profile"`.
+   - Only `app` granted (with valid `appId`) → `profile.key` is the HKDF-derived `app_key`, `keyScope: "app"`.
+   - Neither → `profile.key` is omitted.
+5. On refusal, Opera delivers `{ state, ok: false, error: "denied" }` via the active callback mode.
+
+### App icons and anti-spoofing
+
+- **Optional `icon` field**: `PairV2Request`, `PendingPairInfo`, `AdminRequest::AuthorizeDevice`, and `DeviceInfo` accept an optional `icon` string.
+- **Strict validation**: only inline `data:image/png;base64,...` or `data:image/webp;base64,...` URIs up to **16 KiB** (`16_384` bytes) decoded, verified by PNG/WebP magic bytes on the hub. SVG and remote URLs are stripped to prevent XSS, IP tracking, and post-approval icon swaps.
+- **Frozen presentation**: approved icons are stored in `devices.json` at approval time and rendered inside neutral frames (never Opera's primary brand badge).
+- **Anti-spoofing rules**:
+  - **Verified web `origin`**: in popup mode, Opera displays the browser-verified `origin` and warns if a non-local `origin` does not match a reverse-DNS `app_id`.
+  - **Duplicate `app_id` warning**: Opera warns the user before approval when another already-paired device shares the same `app_id`.
+  - **Domain verification (optional / future)**: reverse-DNS `app_id`s can publish `https://<domain>/.well-known/sampler-app.json` declaring their signing key/icon for a verified badge.
+
 ## Cryptography
 
 - **Invite code KDF**: Argon2id derives the temporary invite endpoint key and proof key from the human-typed code.
