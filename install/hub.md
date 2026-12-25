@@ -61,6 +61,14 @@ On the same network, Opera lists the hub under **Sampler Hubs nearby**. Tap **Li
 Signing in from the network needs Sampler Hub and Opera both up to date. Older versions keep pairing with a code.
 :::
 
+### Opera in a browser
+
+Opera on the web requires a connected, online Sampler Hub before opening the chat:
+
+- If the hub goes offline, is revoked or needs an update, the browser returns to the hub screen until the hub is reachable again.
+- Shared conversation links and pairing links still open directly without a hub.
+- Unpairing in a browser also clears the conversations stored in that browser, without deleting them from the hub.
+
 ## Profiles
 
 ![Profiles on a Sampler Hub](../images/profiles-info.png)
