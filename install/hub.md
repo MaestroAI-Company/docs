@@ -34,6 +34,10 @@ curl -fsSL https://github.com/MaestroAI-Company/sampler-hub/releases/latest/down
 
 The installer verifies every file against the release `SHA256SUMS`, puts `sampler-hub` in `~/.local/bin` (change it with `SAMPLER_HUB_DIR`), and registers a systemd user service (or a launchd agent on macOS) so the hub starts with your session.
 
+### Docker
+
+Run Sampler Hub in a container, optionally alongside a self-hosted iroh relay and Opera web: see [Docker self-hosting](/docs/install/docker/).
+
 ## Pair a device
 
 ![Pairing code to link a device](../images/qr-code-info.png)

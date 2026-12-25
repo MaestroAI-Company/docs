@@ -27,6 +27,8 @@ Devices keep the public n0 relay as their own home relay and still use n0 addres
 
 You need a server reachable from the internet and a domain name pointing to it, for example `relay.example.com`. The relay must be served over HTTPS with a valid certificate, because browsers only reach the hub through it.
 
+To run `iroh-relay` in Docker alongside Sampler Hub and automatic HTTPS, see [Docker self-hosting](/docs/install/docker/).
+
 ### Install
 
 Sampler Hub uses iroh 1.3, so use `iroh-relay` 1.3.0 or a later 1.x release. The [iroh releases](https://github.com/n0-computer/iroh/releases) ship prebuilt binaries. On a 64-bit Raspberry Pi:
