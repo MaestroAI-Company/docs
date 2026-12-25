@@ -67,6 +67,8 @@ On iOS and iPadOS, a Swift module bridges Apple Foundation Models and the Sample
 - Sampler Hub seals every synced record with the profile key using XChaCha20-Poly1305.
 - Sampler Hub pairing stretches the one-time code with Argon2id; device links use X25519 with a commitment.
 - Sampler Hub storage encrypts each row again with XChaCha20-Poly1305 and keeps the key in the OS keychain or a key file.
+- Passkey login verifies WebAuthn assertions (ES256, Ed25519 or RS256) directly on the hub against a challenge bound to the connecting device key, timestamp and single-use nonce.
+- When WebAuthn `prf` is available, the profile key is wrapped with HKDF-SHA256 and XChaCha20-Poly1305 before reaching the hub.
 
 ## Sampler Hub transport
 

@@ -87,6 +87,17 @@ The profile key is created on the device and never reaches the hub in clear. The
 There is no account recovery. If every device is lost and the password is forgotten, the profile cannot be decrypted.
 :::
 
+### Sign in with a passkey
+
+From a paired device with your profile unlocked, open your profile and add a passkey.
+
+On a new browser or desktop app, choose **Sign in with a passkey**. The passkey finds your hub, even outside the local network, and pairs the device in one step:
+
+- On authenticators that support WebAuthn `prf`, the profile key unlocks automatically with no password.
+- Otherwise, Opera pairs the device and asks for your profile password.
+- Self-hosted Opera web instances register passkeys for their own hostname.
+- Admins can turn passkey login off in hub preferences, and you can remove individual passkeys from your profile at any time.
+
 ## Manage the hub from Opera
 
 Switch to **Sampler** with the toggle in Opera's top bar to open the hub page: **Home**, **Profiles**, **Models**, **MCP** and **Preferences**. Admin profiles can:

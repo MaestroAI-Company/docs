@@ -130,6 +130,7 @@ If the hub runs with `--data-dir`, use that directory instead.
 
 - **New devices** get the relay in the pairing link or QR code.
 - **Already paired devices** keep working. They find the hub through address lookup, and Opera saves the new relay for the next connections.
+- **Passkeys** store short custom relay hostnames (up to 31 characters) directly inside the credential handle; longer relays are found through iroh address lookup.
 - **Moving again**, to another relay or back to the public ones, works the same way. You never need to pair again.
 
 While the hub uses a custom relay, **Settings → Sampler Hub** in Opera shows it in a **Custom relay** card.

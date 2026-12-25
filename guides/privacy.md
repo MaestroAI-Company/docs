@@ -44,7 +44,7 @@ Opera supports:
 - **Local JSON export and import**: useful for manual backups and migration.
 - **Sampler Hub**: end-to-end encrypted sync between paired devices.
 
-For PIN-encrypted sync, the PIN is not stored on the server. Losing it means losing access to the encrypted data. For Sampler Hub profiles, the profile key is created on the device and never reaches the hub in clear.
+For PIN-encrypted sync, the PIN is not stored on the server. Losing it means losing access to the encrypted data. For Sampler Hub profiles, the profile key is created on the device and never reaches the hub in clear. Passkeys for Sampler Hub sign-in live in your OS or browser password manager and require no central account server.
 
 ## Sharing
 
